@@ -1,0 +1,353 @@
+﻿[
+    {
+        "name":  "rookgaard-logo",
+        "category":  "branding",
+        "file":  "branding/rookgaard-logo.png",
+        "width":  252,
+        "height":  128,
+        "source_rect":  [
+                            48,
+                            736,
+                            252,
+                            128
+                        ]
+    },
+    {
+        "name":  "home-active",
+        "category":  "menu",
+        "file":  "menu/home-active.png",
+        "width":  55,
+        "height":  77,
+        "source_rect":  [
+                            329,
+                            746,
+                            55,
+                            77
+                        ]
+    },
+    {
+        "name":  "news",
+        "category":  "menu",
+        "file":  "menu/news.png",
+        "width":  43,
+        "height":  53,
+        "source_rect":  [
+                            397,
+                            757,
+                            43,
+                            53
+                        ]
+    },
+    {
+        "name":  "account",
+        "category":  "menu",
+        "file":  "menu/account.png",
+        "width":  43,
+        "height":  54,
+        "source_rect":  [
+                            455,
+                            756,
+                            43,
+                            54
+                        ]
+    },
+    {
+        "name":  "settings",
+        "category":  "menu",
+        "file":  "menu/settings.png",
+        "width":  45,
+        "height":  54,
+        "source_rect":  [
+                            515,
+                            756,
+                            45,
+                            54
+                        ]
+    },
+    {
+        "name":  "support",
+        "category":  "menu",
+        "file":  "menu/support.png",
+        "width":  47,
+        "height":  54,
+        "source_rect":  [
+                            577,
+                            756,
+                            47,
+                            54
+                        ]
+    },
+    {
+        "name":  "play",
+        "category":  "buttons",
+        "file":  "buttons/play.png",
+        "width":  151,
+        "height":  47,
+        "source_rect":  [
+                            665,
+                            741,
+                            151,
+                            47
+                        ]
+    },
+    {
+        "name":  "view-all",
+        "category":  "buttons",
+        "file":  "buttons/view-all.png",
+        "width":  151,
+        "height":  38,
+        "source_rect":  [
+                            665,
+                            788,
+                            151,
+                            38
+                        ]
+    },
+    {
+        "name":  "cancel",
+        "category":  "buttons",
+        "file":  "buttons/cancel.png",
+        "width":  151,
+        "height":  38,
+        "source_rect":  [
+                            665,
+                            826,
+                            151,
+                            38
+                        ]
+    },
+    {
+        "name":  "arrow-red",
+        "category":  "buttons",
+        "file":  "buttons/arrow-red.png",
+        "width":  35,
+        "height":  39,
+        "source_rect":  [
+                            827,
+                            742,
+                            35,
+                            39
+                        ]
+    },
+    {
+        "name":  "arrow-muted",
+        "category":  "buttons",
+        "file":  "buttons/arrow-muted.png",
+        "width":  35,
+        "height":  38,
+        "source_rect":  [
+                            827,
+                            785,
+                            35,
+                            38
+                        ]
+    },
+    {
+        "name":  "ornamental-divider",
+        "category":  "components",
+        "file":  "components/ornamental-divider.png",
+        "width":  365,
+        "height":  28,
+        "source_rect":  [
+                            894,
+                            745,
+                            365,
+                            28
+                        ]
+    },
+    {
+        "name":  "panel-empty",
+        "category":  "components",
+        "file":  "components/panel-empty.png",
+        "width":  88,
+        "height":  90,
+        "source_rect":  [
+                            894,
+                            776,
+                            88,
+                            90
+                        ]
+    },
+    {
+        "name":  "panel-red-header",
+        "category":  "components",
+        "file":  "components/panel-red-header.png",
+        "width":  101,
+        "height":  90,
+        "source_rect":  [
+                            990,
+                            776,
+                            101,
+                            90
+                        ]
+    },
+    {
+        "name":  "server-status",
+        "category":  "components",
+        "file":  "components/server-status.png",
+        "width":  161,
+        "height":  79,
+        "source_rect":  [
+                            1097,
+                            782,
+                            161,
+                            79
+                        ]
+    },
+    {
+        "name":  "progress-bar",
+        "category":  "components",
+        "file":  "components/progress-bar.png",
+        "width":  365,
+        "height":  37,
+        "source_rect":  [
+                            894,
+                            870,
+                            365,
+                            37
+                        ]
+    },
+    {
+        "name":  "discord",
+        "category":  "social",
+        "file":  "social/discord.png",
+        "width":  57,
+        "height":  57,
+        "source_rect":  [
+                            1292,
+                            742,
+                            57,
+                            57
+                        ]
+    },
+    {
+        "name":  "facebook",
+        "category":  "social",
+        "file":  "social/facebook.png",
+        "width":  57,
+        "height":  57,
+        "source_rect":  [
+                            1353,
+                            742,
+                            57,
+                            57
+                        ]
+    },
+    {
+        "name":  "website",
+        "category":  "social",
+        "file":  "social/website.png",
+        "width":  57,
+        "height":  57,
+        "source_rect":  [
+                            1414,
+                            742,
+                            57,
+                            57
+                        ]
+    },
+    {
+        "name":  "knight-example",
+        "category":  "characters",
+        "file":  "characters/knight-example.png",
+        "width":  108,
+        "height":  132,
+        "source_rect":  [
+                            1305,
+                            850,
+                            108,
+                            132
+                        ]
+    },
+    {
+        "name":  "rookgaard-village-banner",
+        "category":  "backgrounds",
+        "file":  "backgrounds/rookgaard-village-banner.png",
+        "width":  558,
+        "height":  100,
+        "source_rect":  [
+                            44,
+                            908,
+                            558,
+                            100
+                        ]
+    },
+    {
+        "name":  "rookgaard-banner",
+        "category":  "decorations",
+        "file":  "decorations/rookgaard-banner.png",
+        "width":  52,
+        "height":  91,
+        "source_rect":  [
+                            638,
+                            910,
+                            52,
+                            91
+                        ]
+    },
+    {
+        "name":  "wooden-sign",
+        "category":  "decorations",
+        "file":  "decorations/wooden-sign.png",
+        "width":  66,
+        "height":  91,
+        "source_rect":  [
+                            694,
+                            910,
+                            66,
+                            91
+                        ]
+    },
+    {
+        "name":  "crossed-swords-shield",
+        "category":  "decorations",
+        "file":  "decorations/crossed-swords-shield.png",
+        "width":  83,
+        "height":  96,
+        "source_rect":  [
+                            764,
+                            906,
+                            83,
+                            96
+                        ]
+    },
+    {
+        "name":  "stone-well",
+        "category":  "decorations",
+        "file":  "decorations/stone-well.png",
+        "width":  96,
+        "height":  92,
+        "source_rect":  [
+                            853,
+                            910,
+                            96,
+                            92
+                        ]
+    },
+    {
+        "name":  "pine-tree",
+        "category":  "decorations",
+        "file":  "decorations/pine-tree.png",
+        "width":  79,
+        "height":  96,
+        "source_rect":  [
+                            956,
+                            906,
+                            79,
+                            96
+                        ]
+    },
+    {
+        "name":  "mossy-rock",
+        "category":  "decorations",
+        "file":  "decorations/mossy-rock.png",
+        "width":  92,
+        "height":  88,
+        "source_rect":  [
+                            1039,
+                            914,
+                            92,
+                            88
+                        ]
+    }
+]
